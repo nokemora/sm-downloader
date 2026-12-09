@@ -1,4 +1,4 @@
-# yt-downloader
+# sm-downloader
 
 A small Python script that downloads YouTube videos (or just the audio as MP3) into your Downloads folder. It is a simple wrapper around [yt-dlp](https://github.com/yt-dlp/yt-dlp), so it also works with other sites that yt-dlp supports, such as X (Twitter), Instagram, Facebook, TikTok and Vimeo.
 <img width="1032" height="548" alt="image" src="https://github.com/user-attachments/assets/93819193-9ff8-4085-abf5-92ac28f04ede" />
